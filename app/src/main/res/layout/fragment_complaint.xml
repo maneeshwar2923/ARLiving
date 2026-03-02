@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MAD Unit 2: LinearLayout
+     MAD Unit 4: Context Menu on RecyclerView items
+     MAD Unit 5: RecyclerView with custom adapter, CRUD -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:orientation="vertical">
+
+    <!-- Complaint Form Section -->
+    <androidx.cardview.widget.CardView
+        style="@style/ARLiving.CardView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="20dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Raise a Complaint"
+                style="@style/ARLiving.SectionTitle" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/tilComplaintTitle"
+                style="@style/ARLiving.TextInputLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:hint="@string/hint_complaint_title">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etComplaintTitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/on_surface"
+                    android:inputType="text" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/tilComplaintDescription"
+                style="@style/ARLiving.TextInputLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:hint="@string/hint_complaint_description">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etComplaintDescription"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/on_surface"
+                    android:inputType="textMultiLine"
+                    android:maxLines="3"
+                    android:minLines="2" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <Spinner
+                android:id="@+id/spinnerComplaintCategory"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginTop="16dp"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:background="@drawable/bg_rounded_field"
+                android:popupBackground="@color/surface_variant"
+                android:entries="@array/complaint_categories" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSubmitComplaint"
+                style="@style/ARLiving.Button"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginTop="24dp"
+                android:text="@string/btn_submit_complaint" />
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <!-- Complaints List Header -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="8dp"
+        android:text="Your Complaints"
+        style="@style/ARLiving.SectionTitle" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="20dp"
+        android:layout_marginBottom="8dp"
+        android:text="Long press to delete"
+        android:textColor="@color/on_surface_secondary"
+        android:textSize="13sp" />
+
+    <!-- Empty State -->
+    <TextView
+        android:id="@+id/tvEmptyComplaints"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:padding="32dp"
+        android:text="@string/no_complaints"
+        android:textColor="@color/on_surface_secondary"
+        android:textSize="16sp"
+        android:visibility="gone" />
+
+    <!-- Unit 5: RecyclerView for complaints -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvComplaints"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:paddingBottom="16dp"
+        android:layout_marginHorizontal="20dp" />
+</LinearLayout>

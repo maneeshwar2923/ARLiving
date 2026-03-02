@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MAD Unit 4: Navigation graph defining all 8 fragment destinations -->
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/dashboardFragment">
+
+    <!-- Fragment 1: Dashboard (Home) -->
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.aishwaryaresidences.fragments.DashboardFragment"
+        android:label="@string/dashboard_title"
+        tools:layout="@layout/fragment_dashboard">
+        <action
+            android:id="@+id/action_dashboard_to_rent"
+            app:destination="@id/rentFragment" />
+        <action
+            android:id="@+id/action_dashboard_to_paymentHistory"
+            app:destination="@id/paymentHistoryFragment" />
+        <action
+            android:id="@+id/action_dashboard_to_complaint"
+            app:destination="@id/complaintFragment" />
+        <action
+            android:id="@+id/action_dashboard_to_menu"
+            app:destination="@id/menuFragment" />
+        <action
+            android:id="@+id/action_dashboard_to_announcement"
+            app:destination="@id/announcementFragment" />
+    </fragment>
+
+    <!-- Fragment 2: Rent Payment -->
+    <fragment
+        android:id="@+id/rentFragment"
+        android:name="com.aishwaryaresidences.fragments.RentFragment"
+        android:label="@string/rent_title"
+        tools:layout="@layout/fragment_rent">
+        <action
+            android:id="@+id/action_rent_to_paymentHistory"
+            app:destination="@id/paymentHistoryFragment" />
+    </fragment>
+
+    <!-- Fragment 3: Payment History -->
+    <fragment
+        android:id="@+id/paymentHistoryFragment"
+        android:name="com.aishwaryaresidences.fragments.PaymentHistoryFragment"
+        android:label="@string/payment_history_title"
+        tools:layout="@layout/fragment_payment_history" />
+
+    <!-- Fragment 4: Complaints -->
+    <fragment
+        android:id="@+id/complaintFragment"
+        android:name="com.aishwaryaresidences.fragments.ComplaintFragment"
+        android:label="@string/complaints_title"
+        tools:layout="@layout/fragment_complaint" />
+
+    <!-- Fragment 5: Weekly Menu -->
+    <fragment
+        android:id="@+id/menuFragment"
+        android:name="com.aishwaryaresidences.fragments.MenuFragment"
+        android:label="@string/menu_title"
+        tools:layout="@layout/fragment_menu">
+        <action
+            android:id="@+id/action_menu_to_suggestion"
+            app:destination="@id/suggestionFragment" />
+    </fragment>
+
+    <!-- Fragment 6: Suggestions -->
+    <fragment
+        android:id="@+id/suggestionFragment"
+        android:name="com.aishwaryaresidences.fragments.SuggestionFragment"
+        android:label="@string/suggestions_title"
+        tools:layout="@layout/fragment_suggestion" />
+
+    <!-- Fragment 7: Announcements -->
+    <fragment
+        android:id="@+id/announcementFragment"
+        android:name="com.aishwaryaresidences.fragments.AnnouncementFragment"
+        android:label="@string/announcements_title"
+        tools:layout="@layout/fragment_announcement" />
+
+    <!-- Fragment 8: SDG 11 Info -->
+    <fragment
+        android:id="@+id/sdgInfoFragment"
+        android:name="com.aishwaryaresidences.fragments.SDGInfoFragment"
+        android:label="@string/sdg_title"
+        tools:layout="@layout/fragment_sdg_info" />
+
+    <!-- Fragment 9: Profile -->
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.aishwaryaresidences.fragments.ProfileFragment"
+        android:label="Profile"
+        tools:layout="@layout/fragment_profile" />
+
+</navigation>

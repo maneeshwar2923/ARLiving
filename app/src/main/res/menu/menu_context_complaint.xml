@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MAD Unit 4: Context Menu for deleting a complaint (long press) -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/menu_delete_complaint"
+        android:title="@string/delete_complaint" />
+</menu>

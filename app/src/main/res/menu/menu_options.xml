@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MAD Unit 4: Options Menu with Logout and SDG Info -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/menu_sdg_info"
+        android:icon="@android:drawable/ic_menu_compass"
+        android:title="@string/menu_sdg_info"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_logout"
+        android:icon="@android:drawable/ic_menu_close_clear_cancel"
+        android:title="@string/menu_logout"
+        app:showAsAction="never" />
+</menu>

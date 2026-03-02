@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Required for Supabase REST API calls -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.ARLiving"
+        tools:targetApi="31">
+
+        <!-- SplashActivity: Entry point (Launcher) -->
+        <activity
+            android:name="com.aishwaryaresidences.activities.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.ARLiving.Splash">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- LoginActivity -->
+        <activity
+            android:name="com.aishwaryaresidences.activities.LoginActivity"
+            android:exported="false" />
+
+        <!-- RegisterActivity -->
+        <activity
+            android:name="com.aishwaryaresidences.activities.RegisterActivity"
+            android:exported="false" />
+
+        <!-- VerifyEmailActivity: Shown after signup for email confirmation -->
+        <activity
+            android:name="com.aishwaryaresidences.activities.VerifyEmailActivity"
+            android:exported="false" />
+
+        <!-- MainActivity: Hosts fragments via Navigation Component -->
+        <activity
+            android:name="com.aishwaryaresidences.activities.MainActivity"
+            android:exported="false" />
+    </application>
+
+</manifest>

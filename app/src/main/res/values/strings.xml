@@ -1,0 +1,155 @@
+<resources>
+    <string name="app_name">Aishwarya Residences</string>
+
+    <!-- Authentication -->
+    <string name="login_title">Welcome Back</string>
+    <string name="login_subtitle">Sign in to Aishwarya Residences</string>
+    <string name="hint_email">Email Address</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_confirm_password">Confirm Password</string>
+    <string name="btn_login">Sign In</string>
+    <string name="btn_register">Create Account</string>
+    <string name="link_register">Don\'t have an account? Register</string>
+    <string name="link_login">Already have an account? Sign In</string>
+    <string name="register_title">Create Account</string>
+    <string name="register_subtitle">Join Aishwarya Residences</string>
+
+    <!-- Registration Fields -->
+    <string name="hint_full_name">Full Name</string>
+    <string name="hint_phone">Phone Number (10 digits)</string>
+    <string name="hint_room_number">Room Number</string>
+    <string name="label_room_type">Room Type</string>
+    <string name="label_gender">Gender</string>
+    <string name="label_dob">Date of Birth</string>
+    <string name="label_notifications">Enable Notifications</string>
+    <string name="label_terms">I agree to the terms and conditions</string>
+    <string name="btn_select_dob">Select Date</string>
+
+    <!-- Room Types (Spinner) -->
+    <string-array name="room_types">
+        <item>Select Room Type</item>
+        <item>Single Sharing</item>
+        <item>Double Sharing</item>
+        <item>Triple Sharing</item>
+    </string-array>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">Dashboard</string>
+    <string name="welcome_format">Welcome, %s!</string>
+    <string name="rent_due_label">Rent Due</string>
+    <string name="complaints_label">Open Complaints</string>
+    <string name="announcements_label">Announcements</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="btn_call_owner">Call PG Owner</string>
+    <string name="btn_open_maps">PG Location</string>
+
+    <!-- Rent -->
+    <string name="rent_title">Rent Payment</string>
+    <string name="current_rent">Current Month Rent</string>
+    <string name="rent_amount_format">₹%,.2f</string>
+    <string name="hint_payment_amount">Payment Amount (₹)</string>
+    <string name="label_payment_method">Payment Method</string>
+    <string name="hint_transaction_ref">Transaction Reference</string>
+    <string name="btn_submit_payment">Submit Payment</string>
+    <string name="label_food_rating">Rate Today\'s Food</string>
+    <string name="food_rating_format">Rating: %d/10</string>
+
+    <!-- Payment Methods (Spinner) -->
+    <string-array name="payment_methods">
+        <item>Select Method</item>
+        <item>UPI</item>
+        <item>Cash</item>
+        <item>Bank Transfer</item>
+        <item>Card</item>
+    </string-array>
+
+    <!-- Payment History -->
+    <string name="payment_history_title">Payment History</string>
+    <string name="btn_sort">Sort</string>
+    <string name="sort_by_date">Sort by Date</string>
+    <string name="sort_by_status">Sort by Status</string>
+    <string name="no_payments">No payment records found</string>
+
+    <!-- Complaints -->
+    <string name="complaints_title">Complaints</string>
+    <string name="hint_complaint_title">Complaint Title</string>
+    <string name="hint_complaint_description">Describe your issue…</string>
+    <string name="label_complaint_category">Category</string>
+    <string name="btn_submit_complaint">Submit Complaint</string>
+    <string name="no_complaints">No complaints filed</string>
+    <string name="delete_complaint">Delete Complaint</string>
+
+    <!-- Complaint Categories (Spinner) -->
+    <string-array name="complaint_categories">
+        <item>Select Category</item>
+        <item>Wifi</item>
+        <item>Electrical</item>
+        <item>Water</item>
+        <item>Food</item>
+        <item>Other</item>
+    </string-array>
+
+    <!-- Menu -->
+    <string name="menu_title">Weekly Menu</string>
+    <string name="breakfast_label">Breakfast</string>
+    <string name="lunch_label">Lunch</string>
+    <string name="snacks_label">Snacks</string>
+    <string name="dinner_label">Dinner</string>
+    <string name="btn_suggest_change">Suggest a Change</string>
+
+    <!-- Suggestions -->
+    <string name="suggestions_title">Menu Suggestions</string>
+    <string name="hint_suggestion">Your suggestion…</string>
+    <string name="label_suggestion_category">Category</string>
+    <string name="btn_submit_suggestion">Submit Suggestion</string>
+    <string name="no_suggestions">No suggestions submitted</string>
+
+    <!-- Suggestion Categories -->
+    <string-array name="suggestion_categories">
+        <item>Select Meal</item>
+        <item>Breakfast</item>
+        <item>Lunch</item>
+        <item>Snacks</item>
+        <item>Dinner</item>
+    </string-array>
+    
+    <string-array name="days_of_week">
+        <item>Select Day</item>
+        <item>Monday</item>
+        <item>Tuesday</item>
+        <item>Wednesday</item>
+        <item>Thursday</item>
+        <item>Friday</item>
+        <item>Saturday</item>
+        <item>Sunday</item>
+    </string-array>
+
+    <!-- Announcements -->
+    <string name="announcements_title">Announcements</string>
+    <string name="no_announcements">No announcements</string>
+
+    <!-- SDG Info -->
+    <string name="sdg_title">SDG 11 – Sustainable Cities</string>
+    <string name="sdg_subtitle">How ARLiving Supports SDG 11</string>
+    <string name="sdg_description">The United Nations Sustainable Development Goal 11 aims to make cities and human settlements inclusive, safe, resilient, and sustainable.\n\nAishwarya Residences digitizes PG management to contribute to SDG 11 by:\n\n• Digital Payments: Reduces paper-based rent collection, promoting efficient resource use\n\n• Online Complaints: Enables faster resolution of maintenance issues, improving living conditions\n\n• Menu Planning: Organized meal scheduling reduces food waste in shared housing\n\n• Community Communication: Digital announcements ensure timely information flow\n\n• Participatory Governance: Resident suggestions foster inclusive decision-making\n\nBy transforming traditional PG management into a digital platform, we promote sustainable shared living practices that align with building inclusive, resilient communities.</string>
+
+    <!-- Options Menu -->
+    <string name="menu_logout">Logout</string>
+    <string name="menu_sdg_info">SDG 11 Info</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_rent">Rent</string>
+    <string name="nav_complaints">Complaints</string>
+    <string name="nav_menu">Menu</string>
+    <string name="nav_announcements">Notices</string>
+
+    <!-- Splash -->
+    <string name="splash_tagline">Your PG, simplified.</string>
+
+    <!-- General -->
+    <string name="loading">Loading…</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="success">Success!</string>
+    <string name="btn_view_history">View Payment History</string>
+</resources>
